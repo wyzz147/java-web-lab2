@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>实验一 - Java Web静态网站</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            color: #fff;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #00d4ff, #7b2fff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .header p {
+            color: #aaa;
+            font-size: 1.1rem;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 30px;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(0, 212, 255, 0.5);
+        }
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        .card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: #00d4ff;
+        }
+        .card p {
+            color: #ccc;
+            line-height: 1.6;
+        }
+        .features {
+            max-width: 800px;
+            margin: 40px auto;
+            text-align: center;
+        }
+        .features h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .feature-item {
+            background: rgba(0, 212, 255, 0.1);
+            padding: 20px;
+            border-radius: 12px;
+        }
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #666;
+            margin-top: 40px;
+        }
+        .btn {
+            display: inline-block;
+            background: linear-gradient(90deg, #00d4ff, #7b2fff);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: transform 0.3s;
+        }
+        .btn:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🌐 Java Web开发技术</h1>
+        <p>实验一 - 静态网站首页</p>
+        <a href="https://github.com" class="btn" target="_blank">查看GitHub仓库</a>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <div class="card-icon">📚</div>
+            <h3>实验目的</h3>
+            <p>学习HTML5和CSS3基础知识，掌握静态网页开发技能，了解网站部署流程，熟悉GitHub Pages托管服务。</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">💻</div>
+            <h3>技术栈</h3>
+            <p>使用HTML5语义化标签构建页面结构，运用CSS3实现响应式布局、渐变背景和动态交互效果。</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">🚀</div>
+            <h3>部署方式</h3>
+            <p>通过GitHub Pages托管静态网站，支持HTTPS访问，提供全球CDN加速，确保网站快速稳定访问。</p>
+        </div>
+    </div>
+
+    <div class="features">
+        <h2>✨ 项目特性</h2>
+        <div class="feature-grid">
+            <div class="feature-item">✅ 响应式设计</div>
+            <div class="feature-item">🎨 现代化UI</div>
+            <div class="feature-item">⚡ 高性能</div>
+            <div class="feature-item">🔒 HTTPS安全</div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025 Java Web开发技术课程 | 实验一</p>
+        <p>部署状态: ✅ 已部署到GitHub Pages</p>
+    </div>
+</body>
+</html>
